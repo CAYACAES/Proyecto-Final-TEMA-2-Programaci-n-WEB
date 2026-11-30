@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La comida basura</title>
+    <link href="estilo.css" rel="stylesheet">
+</head>
+
+<body>
+
+<h1>La comida basura</h1>
+
+<h2>Contenidos</h2>
+
+<ul>
+    <li><a href="https://okdiario.com/curiosidades/quien-invento-comida-rapida-8203909/amp">Su origen</a></li>
+    <li><a href="https://manageat.com/cadenas-de-comida-rapida-claves-exito/">Las cadenas de comida</a></li>
+    <li><a href="https://www.tucanaldesalud.com/es/tusaludaldia/articulos/riesgos-consumir-comida-basura-fast-food">Sus consecuencias</a></li>
+</ul>
+
+<img src="https://cflvdg.avoz.es/sc/m6S_hFlk89ZtXwufvAF61_nqY_A=/768x/2026/11/28/00121795895702406494961/Foto/j_20261128_205052000.jpg" alt="Comida rápida">
+
+<h2>El origen de la comida basura</h2>
+
+<p>
+La comida basura surgió como una forma rápida, sencilla y económica de alimentarse, especialmente en las grandes ciudades, donde las personas tenían cada vez menos tiempo para cocinar. Este tipo de comida comenzó a popularizarse durante el siglo XX, cuando aparecieron los primeros restaurantes especializados en servir alimentos preparados en poco tiempo. Con el desarrollo de la industria alimentaria y la expansión de las ciudades, estos establecimientos fueron creciendo y extendiéndose por diferentes países.
+</p>
+
+<p>
+Con el paso de los años, la comida rápida se convirtió en un fenómeno mundial. Su popularidad aumentó gracias a sus precios asequibles, sus sabores intensos y la comodidad de poder comer sin tener que preparar los alimentos en casa. Actualmente, forma parte de los hábitos alimenticios de muchas personas, especialmente entre los jóvenes.
+</p>
+
+<h3>Características de la comida basura</h3>
+
+<ul>
+    <li>Preparación rápida</li>
+    <li>Precios económicos</li>
+    <li>Alto contenido en grasas, azúcares y sal</li>
+</ul>
+
+<h3>Principales motivos de su popularidad</h3>
+
+<ol>
+    <li>Rapidez a la hora de comer</li>
+    <li>Facilidad para encontrar estos establecimientos</li>
+    <li>Publicidad y ofertas atractivas</li>
+</ol>
+
+<h3>Las cadenas de comida</h3>
+
+<p>
+Las cadenas de comida rápida son empresas que cuentan con restaurantes en diferentes ciudades y países. Algunas de las más conocidas a nivel mundial son McDonald's, Burger King, KFC, Domino's Pizza y Subway. Estas empresas ofrecen productos similares en sus establecimientos, lo que permite que los consumidores encuentren prácticamente la misma comida en diferentes partes del mundo.
+</p>
+
+<p>
+Su éxito se debe principalmente a la rapidez del servicio, la variedad de sus menús y las numerosas campañas publicitarias que realizan. Además, muchas de estas cadenas utilizan ofertas, promociones y aplicaciones móviles para atraer a nuevos clientes y conseguir que los consumidores repitan sus compras.
+</p>
+
+<p>
+Aunque cada empresa tiene sus propios productos, la mayoría ofrece hamburguesas, patatas fritas, pizzas, bocadillos, refrescos y otros alimentos preparados rápidamente. Estas cadenas se han convertido en una parte importante de la alimentación actual y tienen una gran influencia en los hábitos de consumo de la sociedad.
+</p>
+
+<h3>Sus consecuencias</h3>
+
+<p>
+La comida basura puede tener consecuencias negativas para la salud cuando se consume de manera frecuente y en grandes cantidades. Estos alimentos suelen contener demasiadas grasas saturadas, azúcares y sal, mientras que normalmente aportan menos fibra, vitaminas y minerales que otros alimentos más saludables.
+</p>
+
+<p>
+Una alimentación basada habitualmente en este tipo de productos puede favorecer la aparición de diferentes problemas de salud. Además, sustituir comidas variadas por comida rápida puede provocar desequilibrios nutricionales, ya que el organismo necesita diferentes nutrientes para funcionar correctamente.
+</p>
+
+<h3>Principales consecuencias</h3>
+
+<ul>
+    <li>Mayor riesgo de obesidad</li>
+    <li>Problemas cardiovasculares</li>
+    <li>Mayor riesgo de diabetes tipo 2</li>
+    <li>Desequilibrios en la alimentación</li>
+</ul>
+
+<p>
+Por otro lado, el consumo excesivo de comida basura también puede influir en los hábitos de vida, haciendo que algunas personas reduzcan el consumo de frutas, verduras y otros alimentos necesarios para una dieta equilibrada.
+</p>
+
+<p>
+Es importante recordar que consumir comida rápida de vez en cuando no significa tener una mala alimentación. Lo fundamental es mantener una dieta variada y equilibrada, beber suficiente agua y realizar actividad física de forma habitual. De esta manera, podemos disfrutar de diferentes alimentos sin descuidar nuestra salud.
+</p>
+
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/G9OAZ_UiA20"
+    title="Vídeo sobre comida basura"
+    allowfullscreen>
+</iframe>
+
+</body>
+</html>
+
